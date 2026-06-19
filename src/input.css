@@ -1,0 +1,48 @@
+@import "tailwindcss";
+
+aside,
+header,
+main{
+    @apply border;
+}
+
+aside{
+@apply sticky top-0 h-screen;
+}
+
+nav div {
+    @apply flex items-center gap-3;
+}
+
+nav div p {
+    @apply font-semibold;
+}
+
+header button{
+    @apply bg-blue-500 text-white px-2 md:px-6 rounded-lg md:text-base text-[12px];
+}
+
+.project div {
+    @apply border-l-orange-400 border-l-8 border border-gray-400 p-3 rounded-sm ml-3;
+}
+#icons {
+    @apply flex ml-55 w-0 gap-3 border-none;
+}
+
+
+
+
+
+
+/* main section div{
+    @apply border border-l-8 border-orange-500 ;
+}
+
+main section div h1{
+    @apply font-semibold text-2xl;
+}
+
+main section div p{
+    @apply text-shadow-md;
+} */
+
